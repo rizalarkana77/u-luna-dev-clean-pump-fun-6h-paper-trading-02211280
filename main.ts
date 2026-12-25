@@ -1,4 +1,5 @@
 // Clean Ledger v1 — Clean Pump.fun 6H Paper Trading Benchmark (Dec 24).
+// Finisher revision: vendor shim added, entry logic unchanged.
 //
 // This is the "clean benchmark" variant, deliberately unlike a momentum
 // sniper: the ranking metric is net PnL, but the way to survive a frozen
